@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document Structure</title>
+    <style>
+        *{
+            background-color:rgb(141, 203, 154);
+        }
+        h1{
+            text-align:center;
+            font-family: 'Times New Roman','Times New Roman', Times, serif;
+        }
+        p{
+            border-bottom: 10px;
+            font-size: 20px;
+        }
+        div{
+            height: 100px
+            width: 100px;
+            padding: 20px;
+        }
+        button:hower{
+            color:blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome To My WebPage</h1>
+    <p>HTML (HyperText Markup Language) is the standard language used to create and structure web pages.</p> 
+    <p>It tells a web browser what content to display and how it is organized, such as text, images, links, tables, and forms.</p> 
+    <div>
+        <image src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3h_FCf0NHUA9NsDvIszjZtX8_NLBsmChPUhf6oi_HfWP9cFmKSU-SQ26D30EUfxn9GZW5ovkUscj4hUt8vT66raKmDRBy3_s5GwiE-2g7-CTcs_hGf0HOCVrCNuG0FjLDVqmBVXAKi0_lv33FXEVIgNHtPYbCH-5E7cGFs8S-lEIBKtHpNuryhaJpBQ/w1200-h630-p-k-no-nu/IMG-20230305-WA0000.jpg"attribute="Image1",height="20px",width="60px"></image><br><br>
+    </div>
+    <p>Click the below link to open Google:</p>
+    <button id="btn">Click Here</button>
+    <script>
+        document.getElementById("btn").addEventListener("click",function(){
+            alert("Button was clicked");
+                window.open("https://www.google.com", "_blank");
+            
+        });
+    </script>
+</body>
+</html>
